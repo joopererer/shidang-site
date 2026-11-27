@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾档 隐私权政策</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#151515,#eeeeea);--mut:light-dark(#5f5f5a,#a5a5a0);--line:light-dark(#e4e4df,#2e2e30);--hot:#ff2e55}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:34px;line-height:1.15;margin:0 0 4px;font-weight:900}
+h2{font-size:19px;margin:32px 0 6px}
+p,li{max-width:66ch}
+ul{padding-left:1.2em}
+.meta{color:var(--mut);font-size:14px}
+.en{color:var(--mut)}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0 20px}
+a{color:var(--hot)}
+</style>
+</head>
+<body>
+<main>
+  <p><a href="./">← 拾档 Shidang</a></p>
+  <h1>隐私权政策 · Privacy Policy</h1>
+  <p class="meta">生效日期 · Effective date：2026-11-27</p>
+
+  <h2>1. 收集哪些信息 · What we collect</h2>
+  <ul>
+    <li>通过 Google 登录获得的基本账号信息：Google 账号 ID、电子邮件地址、姓名和头像（openid、email、profile）。</li>
+    <li>你主动收藏的内容的元数据：档案名称、标题、备注、来源链接、作者、收藏时间等。</li>
+    <li>缩略图：为方便在各设备上浏览而生成的小尺寸预览图。</li>
+  </ul>
+  <p class="en">Basic account information from Google Sign-In (account ID, email, name, profile picture), metadata of the items you save (archive names, titles, notes, source links, authors, timestamps), and small thumbnails generated for browsing.</p>
+
+  <h2>2. Google Drive 权限 · Google Drive access</h2>
+  <p>拾档只申请 <code>https://www.googleapis.com/auth/drive.file</code>。拾档只能访问它自己在你的 Drive 中创建的文件（例如“拾档/”文件夹中的原图），以及你主动选择交给拾档的文件；无法读取、修改或删除你 Drive 中的其他文件。</p>
+  <p class="en">Shidang requests only the <code>drive.file</code> scope. It can access only files it creates in your Drive (for example, original images in the "拾档/" folder) and files you explicitly choose to open with it. It cannot read, change or delete any other files in your Drive.</p>
+
+  <h2>3. 信息存放在哪里 · Where data is stored</h2>
+  <ul>
+    <li>原始文件存放在你自己的 Google Drive 中。</li>
+    <li>元数据和缩略图存放在 Supabase（托管数据库与存储服务），每位用户只能访问自己的数据。</li>
+    <li>数据库会定期备份到开发者的私有存储中，仅用于故障恢复。</li>
+  </ul>
+  <p class="en">Original files stay in your own Google Drive. Metadata and thumbnails are stored in Supabase, with access restricted so each user can only access their own data. The database is backed up periodically to private storage for disaster recovery only.</p>
+
+  <h2>4. 如何使用信息 · How data is used</h2>
+  <p>这些信息只用于提供拾档本身的功能：登录、保存和整理你的收藏，以及在你的各个设备之间显示它们。拾档不出售你的信息，不用于广告，也不与第三方共享，法律要求的情况除外。</p>
+  <p class="en">Data is used only to provide Shidang's features: signing in, saving and organizing your items, and showing them across your devices. Shidang does not sell your data, does not use it for advertising and does not share it with third parties, except where required by law.</p>
+  <p>拾档对通过 Google API 获得的信息的使用，遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服务用户数据政策</a>，包括其中的“有限使用”要求。</p>
+  <p class="en">Shidang's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>5. 删除与撤销 · Deletion and revocation</h2>
+  <p>你可以随时在 Google 账号的“第三方访问”设置中撤销拾档的授权。如需删除拾档保存的你的全部元数据和缩略图，请发邮件联系；你 Drive 中的文件由你自己管理。</p>
+  <p class="en">You can revoke Shidang's access at any time in your Google Account's third-party access settings. To delete all metadata and thumbnails Shidang stores for you, contact us by email. Files in your Drive remain under your control.</p>
+
+  <h2>6. 变更 · Changes</h2>
+  <p>本政策如有变更，会在此页面更新并修改生效日期。</p>
+  <p class="en">Changes to this policy will be posted on this page with an updated effective date.</p>
+
+  <hr>
+  <p>联系 · Contact：joopererer@gmail.com</p>
+</main>
+</body>
+</html>
